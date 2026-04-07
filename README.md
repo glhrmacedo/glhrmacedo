@@ -1,4 +1,4 @@
-## Hi there 👋
+## 👋 Hi there, I am [Guilherme Macedo](http://lattes.cnpq.br/8855130251897093)
 
 <!--
 **glhrmacedo/glhrmacedo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
